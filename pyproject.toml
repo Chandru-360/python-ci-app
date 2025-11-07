@@ -1,0 +1,23 @@
+[project]
+name = "python-ci-app"
+version = "0.1.0"
+description = "Sample Python project for Opsera CI testing"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 88
+select = ["E", "F"]
+
+[tool.black]
+line-length = 88
+target-version = ["py312"]
+
+[tool.mypy]
+python_version = 3.12
+ignore_missing_imports = true
+
+[tool.bandit]
+skips = ["B101"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
